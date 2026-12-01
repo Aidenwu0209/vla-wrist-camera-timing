@@ -1,0 +1,201 @@
+{
+  "suite": "libero_goal",
+  "task": 2,
+  "instruction": "put the wine bottle on top of the cabinet",
+  "init_id": 10,
+  "env_seed": 21010,
+  "policy_seed": 22010,
+  "arm": "periodic",
+  "steps": 102,
+  "success": true,
+  "seconds": 39.114,
+  "step_limit": 300,
+  "hz": 20,
+  "H_exec": 20,
+  "H_pred": 50,
+  "device": "cpu",
+  "initial_hash": "4a527353da9831e0deaa7fb9b3c9df79478b533cce5fa90a099a4a70a068e773",
+  "init_state_hash": "865c0474f34d68bae4d20861df61e57a1de898ec1c1af1c91c40ed04fe5d9304",
+  "prefix_hash": "f55c6f1d7a282ae4c2e2654d175a35e26e6cd2ed39f9bbaa688389eba78e3f04",
+  "action_hash": "4e01c7a243c77a6f2f4d461cdceb062b111b580bd9d1bff4b4e0509c071c0ace",
+  "initial_wire_hash": "66e230500b5f615ff7b7c1a75bcda654c72e3ac074a6f7b47b35aff9e06b80c2",
+  "bytes_per_packet": 388800,
+  "initial_free_bytes": 388800,
+  "paid_packets": 2,
+  "consumed_paid_packets": 2,
+  "paid_bytes": 777600,
+  "packets": [
+    {
+      "capture_step": 19,
+      "request_step": 19,
+      "due_step": 20,
+      "received_step": 20,
+      "first_use_step": 20,
+      "bytes": 388800,
+      "source_hash": "5d9f002f12dea0e94942cb03279b8d557ef58ef7ed77ba859f98027023612ac2"
+    },
+    {
+      "capture_step": 59,
+      "request_step": 59,
+      "due_step": 60,
+      "received_step": 60,
+      "first_use_step": 60,
+      "bytes": 388800,
+      "source_hash": "2b0b57648512df4326c8c738ec697bf546a04224f094592c27cd43dc14090cae"
+    }
+  ],
+  "decisions": [
+    {
+      "step": 19,
+      "q": 1,
+      "visible_source_step": 0,
+      "visible_wrist_hash": "66e230500b5f615ff7b7c1a75bcda654c72e3ac074a6f7b47b35aff9e06b80c2",
+      "remaining_before": 2,
+      "request": true,
+      "features": {
+        "dz_recent": -0.030074238777160645,
+        "travel_since_frame": 0.10922328382730484,
+        "grip_delta_recent": 0.0002525448799133301,
+        "grip_width": 0.07896913588047028,
+        "age_steps": 19,
+        "num_steps_to_limit": 281,
+        "horizon": 20,
+        "base_height_delta": -0.06526792049407959
+      }
+    },
+    {
+      "step": 39,
+      "q": 2,
+      "visible_source_step": 19,
+      "visible_wrist_hash": "5d9f002f12dea0e94942cb03279b8d557ef58ef7ed77ba859f98027023612ac2",
+      "remaining_before": 1,
+      "request": false,
+      "features": {
+        "dz_recent": -0.002811729907989502,
+        "travel_since_frame": 0.13585469126701355,
+        "grip_delta_recent": -0.04288291931152344,
+        "grip_width": 0.031667232513427734,
+        "age_steps": 20,
+        "num_steps_to_limit": 261,
+        "horizon": 20,
+        "base_height_delta": -0.17447394132614136
+      }
+    },
+    {
+      "step": 59,
+      "q": 3,
+      "visible_source_step": 19,
+      "visible_wrist_hash": "5d9f002f12dea0e94942cb03279b8d557ef58ef7ed77ba859f98027023612ac2",
+      "remaining_before": 1,
+      "request": true,
+      "features": {
+        "dz_recent": 0.041620492935180664,
+        "travel_since_frame": 0.07993576675653458,
+        "grip_delta_recent": -0.0002552531659603119,
+        "grip_width": 0.020588885992765427,
+        "age_steps": 40,
+        "num_steps_to_limit": 241,
+        "horizon": 20,
+        "base_height_delta": -0.12238502502441406
+      }
+    },
+    {
+      "step": 79,
+      "q": 4,
+      "visible_source_step": 59,
+      "visible_wrist_hash": "2b0b57648512df4326c8c738ec697bf546a04224f094592c27cd43dc14090cae",
+      "remaining_before": 0,
+      "request": false,
+      "features": {
+        "dz_recent": 0.04852163791656494,
+        "travel_since_frame": 0.26559165120124817,
+        "grip_delta_recent": 0.00020106323063373566,
+        "grip_width": 0.020969603210687637,
+        "age_steps": 20,
+        "num_steps_to_limit": 221,
+        "horizon": 20,
+        "base_height_delta": 0.09478497505187988
+      }
+    },
+    {
+      "step": 99,
+      "q": 5,
+      "visible_source_step": 59,
+      "visible_wrist_hash": "2b0b57648512df4326c8c738ec697bf546a04224f094592c27cd43dc14090cae",
+      "remaining_before": 0,
+      "request": false,
+      "features": {
+        "dz_recent": -0.04020869731903076,
+        "travel_since_frame": 0.31573283672332764,
+        "grip_delta_recent": 1.840852200984955e-05,
+        "grip_width": 0.021116608753800392,
+        "age_steps": 40,
+        "num_steps_to_limit": 201,
+        "horizon": 20,
+        "base_height_delta": 0.0700761079788208
+      }
+    }
+  ],
+  "queries": [
+    {
+      "step": 0,
+      "wrist_source": 0,
+      "source_wire_sha256": "66e230500b5f615ff7b7c1a75bcda654c72e3ac074a6f7b47b35aff9e06b80c2",
+      "ext_hash": "6396bbcd9bfe37bf316be1292d3d4abd406df50f24606fcd6c7ae12cd8244d95",
+      "state_hash": "9dd0f29e63403a0520a3ad91c17da545390b23e26d4040df68f6b810c243fad8",
+      "wrist_hash": "cefb691cdbc5a8d81a59ea322bfd9db4f988c369d66a0c91d41f5da8ccd42b0c",
+      "executed_prefix_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "executed_chunk_hash": "f55c6f1d7a282ae4c2e2654d175a35e26e6cd2ed39f9bbaa688389eba78e3f04"
+    },
+    {
+      "step": 20,
+      "wrist_source": 19,
+      "source_wire_sha256": "5d9f002f12dea0e94942cb03279b8d557ef58ef7ed77ba859f98027023612ac2",
+      "ext_hash": "18741c7d79b91330829a5fb003a13f6d7664f7cb14cf0809ba08b7c1684459c1",
+      "state_hash": "6b8ae4a82a4fb0aea2ca8fa9d4034cdbe93e12ef345b5763d8d1cf8e44f202db",
+      "wrist_hash": "f832654ffaf45983f49ff22afd2928eeaf0ed2d93f6120021fa28c1fc6a3d431",
+      "executed_prefix_hash": "f55c6f1d7a282ae4c2e2654d175a35e26e6cd2ed39f9bbaa688389eba78e3f04",
+      "executed_chunk_hash": "93dbeb4091eaa8c71b454be805090e8b72258315ac9a4e991f9b84f615c7b39e"
+    },
+    {
+      "step": 40,
+      "wrist_source": 19,
+      "source_wire_sha256": "5d9f002f12dea0e94942cb03279b8d557ef58ef7ed77ba859f98027023612ac2",
+      "ext_hash": "9d0298969d8939f2331598ee577a41b77129bf247755425c96d622188293d568",
+      "state_hash": "9e06e10e5d4d1892f697dfa5c87cb292ee61397bb61552c5b0892bbea53f2979",
+      "wrist_hash": "f832654ffaf45983f49ff22afd2928eeaf0ed2d93f6120021fa28c1fc6a3d431",
+      "executed_prefix_hash": "497ffe3721fbc0d33ec86b12237a6b864ab4ee6aa8d8b72666d70d818df98202",
+      "executed_chunk_hash": "e8a928608f3e425b74d25f64b74b5de36850b352c3fdddd8bbe960482f4e0809"
+    },
+    {
+      "step": 60,
+      "wrist_source": 59,
+      "source_wire_sha256": "2b0b57648512df4326c8c738ec697bf546a04224f094592c27cd43dc14090cae",
+      "ext_hash": "169cd8095b2fa4af7ebff12abac85efc15ea0e214f3e3576aeddd05163914b9d",
+      "state_hash": "acee6ef8fc3fcd5f1f9b9d61cddc570aca618ece15c690c5a8806a2cd3363a88",
+      "wrist_hash": "2c786c27066174815ba6305450a80dfe9763206c1a2660553b4bbb93b6132291",
+      "executed_prefix_hash": "05f0424833ba0e56a9613c0793a61ce6c3e99d217202d7713c825545f6ed10a5",
+      "executed_chunk_hash": "fe2df8c2a19bc534000e5364c6149d14dc41b899f29e423661fb7353a1bedfb7"
+    },
+    {
+      "step": 80,
+      "wrist_source": 59,
+      "source_wire_sha256": "2b0b57648512df4326c8c738ec697bf546a04224f094592c27cd43dc14090cae",
+      "ext_hash": "0a4341da4c100938dbc3ef6dc0be88ff8f5271c4026135fdf73d82e457401eb3",
+      "state_hash": "9607380b1dda2bf0ccbb1128d9d8645237fb37247db0fbe0783aa15606458e03",
+      "wrist_hash": "2c786c27066174815ba6305450a80dfe9763206c1a2660553b4bbb93b6132291",
+      "executed_prefix_hash": "262a042e11b70c4cf93906b097cf3a7024a27188ab63eaa74c9b5f61d513884b",
+      "executed_chunk_hash": "029c2f9123fefe9fd1f9e323cf860773198d82bc46d3595604bea2a91eac96cd"
+    },
+    {
+      "step": 100,
+      "wrist_source": 59,
+      "source_wire_sha256": "2b0b57648512df4326c8c738ec697bf546a04224f094592c27cd43dc14090cae",
+      "ext_hash": "e65ec05abe2743aa493b087f76339cb9a46004dfc9edc8b0fbb3b33036d7888e",
+      "state_hash": "64c8bc9f73c2aafe3ddef390cd2c2865c6c21092c89c861a44f6f5f29a8d4cde",
+      "wrist_hash": "2c786c27066174815ba6305450a80dfe9763206c1a2660553b4bbb93b6132291",
+      "executed_prefix_hash": "66bb60609ed6693f7f8ded44da7059404f34e7034280ba9ae09e3da986b4c9e1",
+      "executed_chunk_hash": "a49003b982252036cf1906f7e605c1c2a82f273b80cc79191fe59758635c0c7f"
+    }
+  ]
+}

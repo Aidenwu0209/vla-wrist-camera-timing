@@ -1,0 +1,5 @@
+2026-11-27T09:15:20+08:00
+9a9f6413e42c0f332fccbce9a0dc796af2790f82cf002f791cdbf7e01e1afca8  smolvla_libero/model.safetensors
+2a0e29448111df56b9485cb1f964db799205794c49baeda48ef960589ce649ab  xvla-libero/model.safetensors
+7e241bd630a3719a56157a497ce5d08f244784f1
+Python 3.12.3

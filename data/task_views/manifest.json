@@ -1,0 +1,145 @@
+{
+  "selection": "Lowest common holdout state ID (10) for each of the six tasks",
+  "render": "LIBERO, CPU/Mesa, reset with original settle steps and the same orientation as policy input",
+  "source": "Regenerated reset images, checked against frozen per-query input digests. No policy inference.",
+  "rows": [
+    {
+      "suite": "libero_spatial",
+      "task": 2,
+      "instruction": "pick up the black bowl from table center and place it on the plate",
+      "init_id": 10,
+      "env_seed": 21010,
+      "receipt": "results/smol_spatial2_10/episodes/libero_spatial_t2_i10_periodic.json",
+      "receipt_sha256": "3b6c4f0e755e8d9472b340767e97e3e9926609e9627d1495b85d64d0d355e4e4",
+      "init_state_hash": "a5783c80f66d8ee9f612b35b9451f4d856d51490248ddfafb528e325f8e6764c",
+      "step": 0,
+      "external": {
+        "file": "libero_spatial_2_external.png",
+        "png_sha256": "7a0c707174c48e5f7083fa5a815ccc34746beca6e7904179dd7e76b0c4bb54ab",
+        "wire_sha256_chw_uint8": "d30c854c09936457b9b2eb56216f70abf2eabafa13c0b1bd365cd9537bd6cfd8",
+        "model_input_sha256_nchw_float32": "3d1f8154af41ab534651f69f4e0b2095380870cb28df01dd63d7c2c9d73415e5"
+      },
+      "wrist": {
+        "file": "libero_spatial_2_wrist.png",
+        "png_sha256": "d2de5121220cb171d965f1dba28fbb7f2bb35b139afd62e0bc42b95f65e61247",
+        "wire_sha256_chw_uint8": "ac7f70cb87b6210fe3e2304e5ea9d4011f69e2399f14d8a4203b752bc18a0b2e",
+        "model_input_sha256_nchw_float32": "e69857c7ccdf1f60eae94267befc06faf3a76b703904c1b974adbf579b91b444"
+      }
+    },
+    {
+      "suite": "libero_object",
+      "task": 1,
+      "instruction": "pick up the cream cheese and place it in the basket",
+      "init_id": 10,
+      "env_seed": 21010,
+      "receipt": "results/smol_object1_10/episodes/libero_object_t1_i10_periodic.json",
+      "receipt_sha256": "ecfac72a6638e2c23a2970ec02cfbe2efe1e04ad3fa5654f456f3055d892b932",
+      "init_state_hash": "e3b4d6e00dbc914de585d0e085da98d21b262d8d43ef9fc8ec059cc68a8efdc8",
+      "step": 0,
+      "external": {
+        "file": "libero_object_1_external.png",
+        "png_sha256": "5c5ca2af55b5a0e8d3b1e6090e620a8fcf1f3815b0c8465432a64d23671d18a8",
+        "wire_sha256_chw_uint8": "8a8c13ec4b5a4b21f0e5fb4d50e04df115bcdd67be55146a8d64bbe7129d1af0",
+        "model_input_sha256_nchw_float32": "c7de0756e7a9af241bad8322c56cac1ae68a4ceba985220a03fd35e3cfbd8779"
+      },
+      "wrist": {
+        "file": "libero_object_1_wrist.png",
+        "png_sha256": "6864ad1ecea2408f660646f7feee0cce81f9a7d377f70cbdb1a8cc7256b79aa1",
+        "wire_sha256_chw_uint8": "540bb0344b752185f4881e42697c63f46356196070080d69cc041810fae04928",
+        "model_input_sha256_nchw_float32": "28b0f119230409471e6acd079f0b717cbd2bcd863f990a2f2065b8f7d530db64"
+      }
+    },
+    {
+      "suite": "libero_goal",
+      "task": 2,
+      "instruction": "put the wine bottle on top of the cabinet",
+      "init_id": 10,
+      "env_seed": 21010,
+      "receipt": "results/smol_goal2_10/episodes/libero_goal_t2_i10_periodic.json",
+      "receipt_sha256": "20005c5c0d477d22c92db575ec97b4dc9ac0162ec5e0423df495cd5314105094",
+      "init_state_hash": "865c0474f34d68bae4d20861df61e57a1de898ec1c1af1c91c40ed04fe5d9304",
+      "step": 0,
+      "external": {
+        "file": "libero_goal_2_external.png",
+        "png_sha256": "5b946d18a3971f5ef5e46b18d1a83c98d0f51a0092fdeb3ed5aea8841766b725",
+        "wire_sha256_chw_uint8": "358ab389403bf75296aee5fc8299f9c7086bcc2acc263abfed93fb6aea3ffc76",
+        "model_input_sha256_nchw_float32": "6396bbcd9bfe37bf316be1292d3d4abd406df50f24606fcd6c7ae12cd8244d95"
+      },
+      "wrist": {
+        "file": "libero_goal_2_wrist.png",
+        "png_sha256": "9d172de66e7df950222b8168701085593d122bd2ff28af66f687a8a2ab1a49f2",
+        "wire_sha256_chw_uint8": "66e230500b5f615ff7b7c1a75bcda654c72e3ac074a6f7b47b35aff9e06b80c2",
+        "model_input_sha256_nchw_float32": "cefb691cdbc5a8d81a59ea322bfd9db4f988c369d66a0c91d41f5da8ccd42b0c"
+      }
+    },
+    {
+      "suite": "libero_goal",
+      "task": 3,
+      "instruction": "open the top drawer and put the bowl inside",
+      "init_id": 10,
+      "env_seed": 21010,
+      "receipt": "results/smol_goal3_10/episodes/libero_goal_t3_i10_periodic.json",
+      "receipt_sha256": "9479a73b482f28d42bbc46cedd25ae1d9604d53b76271219e7472eefac6fc782",
+      "init_state_hash": "9f29c75aa4b97b9c8d84793b99d41a4faf8ff84cfe3be7d36c067c15f400721a",
+      "step": 0,
+      "external": {
+        "file": "libero_goal_3_external.png",
+        "png_sha256": "6b5c17024d8a4eedd6f50407138fb3ad40a7b8641c94edaeb70f3d4fcbce03cb",
+        "wire_sha256_chw_uint8": "d09a348dbee076d7e6ac1eebe0529cc2f05626c3c47ccc898236cb4d719ea7da",
+        "model_input_sha256_nchw_float32": "98898e0c90e8b036a653612c71da5dfc37b44378a0a881e3ef5dbc3d7308677d"
+      },
+      "wrist": {
+        "file": "libero_goal_3_wrist.png",
+        "png_sha256": "0fe453d66ebc4f39211117c5ed232353249b23322be3c5b284db06c5de302fb4",
+        "wire_sha256_chw_uint8": "430fce0bdfd698daf0fc799c29643784a1f6f49c96171c5f1c3d14eec2993382",
+        "model_input_sha256_nchw_float32": "e748e43984f5c519e6f250b4922e1334144e717118c263f512de8665ef387ce6"
+      }
+    },
+    {
+      "suite": "libero_goal",
+      "task": 7,
+      "instruction": "turn on the stove",
+      "init_id": 10,
+      "env_seed": 21010,
+      "receipt": "results/smol_goal7_10/episodes/libero_goal_t7_i10_periodic.json",
+      "receipt_sha256": "b207f2419d9f75279592bae05372ebf1f421e3d16c67dbe0447fbb40b2a19e7d",
+      "init_state_hash": "c310a53a84f33311ff088c0ed6198a9c6a5cd8860212d22e4e9225e6ba05cc0a",
+      "step": 0,
+      "external": {
+        "file": "libero_goal_7_external.png",
+        "png_sha256": "e42600d1474228adfc4a31c4ddb71d3e6a03603d35a5b3299719ec03a24d8a2b",
+        "wire_sha256_chw_uint8": "76353d82d465cf1e4e124f92ddfcfefa47f3849ce4a2cbca933e435c2ca287f4",
+        "model_input_sha256_nchw_float32": "9c340801d92dd0371fb8f77a33092a7ab6eea60523c1a8f10a07d87e47220b1a"
+      },
+      "wrist": {
+        "file": "libero_goal_7_wrist.png",
+        "png_sha256": "8a5e04be03d2a6a4314000bd97c9796ba4a3987ec318b8d951b8195ae8c9fb70",
+        "wire_sha256_chw_uint8": "a44101b4cc7e707a9d158fad1fa5d26208eda54e6c9f3827d3c5a931fb7749da",
+        "model_input_sha256_nchw_float32": "1d134f1b5465e2869e2d1f443a376b1e9f92caa48630ff021ee472a7caf4e306"
+      }
+    },
+    {
+      "suite": "libero_10",
+      "task": 2,
+      "instruction": "turn on the stove and put the moka pot on it",
+      "init_id": 10,
+      "env_seed": 21010,
+      "receipt": "results/smol_102_10/episodes/libero_10_t2_i10_periodic.json",
+      "receipt_sha256": "e446ee5f55bd06f12e4f038fbc3b2a911e6b83694b79ed03ff292c3027203366",
+      "init_state_hash": "f75f908010665975aa51b3dd00798d8da79ee47d1d2c0a2460941e507dbd5736",
+      "step": 0,
+      "external": {
+        "file": "libero_10_2_external.png",
+        "png_sha256": "3163c777841b195a2166236e5ecf673e76e631e0109c3b16f46516ca40e5921d",
+        "wire_sha256_chw_uint8": "086ad92b00d7d6c6648648db12671b1ab8e53259abd6b4237972ecc19f47e169",
+        "model_input_sha256_nchw_float32": "6db3c5d15e3485ee3ff498e031df0bdcb0605fa0e5703e5fa72eff33ee0f9d07"
+      },
+      "wrist": {
+        "file": "libero_10_2_wrist.png",
+        "png_sha256": "57ae2bc94e498c8ddc7041c5678c5baa018a606b0c32dd005160b59bd6f20a8f",
+        "wire_sha256_chw_uint8": "e20760731f0d2c2917851fcc2e94cdd06cc34500af6cf05a39f620cc166f4206",
+        "model_input_sha256_nchw_float32": "4af862adaaed46768c4e8df599a221e3034fe2ba13059cddb89d5e07db35568c"
+      }
+    }
+  ]
+}

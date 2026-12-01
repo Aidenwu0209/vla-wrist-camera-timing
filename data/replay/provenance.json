@@ -1,0 +1,55 @@
+{
+  "selection": "Minimum initial-state ID in the prospective contact-at-capture stratum",
+  "candidate_ids": [
+    10,
+    13,
+    16,
+    17,
+    18,
+    22,
+    23,
+    32,
+    34,
+    35
+  ],
+  "selected_id": 10,
+  "suite": "libero_goal",
+  "task": 0,
+  "control_hz": 20,
+  "replay_records": "data/replay/episodes",
+  "reference_records": "data/replay/reference",
+  "match": "Both complete replay receipts equal their original reference except wall-clock runtime.",
+  "arms": {
+    "fresh": {
+      "steps": 148,
+      "success": true,
+      "cohort": "prospective",
+      "opening_at_120_mm": -1.6326794846622934,
+      "opening_at_140_mm": 102.35972857078183,
+      "capture_for_q120": 119,
+      "capture_for_q140": 119,
+      "frozen_receipt_sha256": "eb5eadbe735a962c089cba56c8b3ad507ec70a875e7bed0d3742f6a9a9549736",
+      "replay_receipt_sha256": "b4df8056718232683ebc36ebdfbacea51478a4d86c474a2972c597af877ac315",
+      "all_actions_sha256": "e20ea790dc9b9a2117e7809f5895a35732a14b1198537d3202e4a56a4d9b1def",
+      "pre_intervention_actions_sha256": "438f80fcf84eda18bdeb31f6a8aae5e90ec0f9f0984c2128ad37f392f31ff8a8",
+      "numeric_samples": 149,
+      "lossless_rgb_files": 20
+    },
+    "stale": {
+      "steps": 167,
+      "success": true,
+      "cohort": "prospective",
+      "opening_at_120_mm": -1.6326794846622934,
+      "opening_at_140_mm": -0.668221601548654,
+      "capture_for_q120": 79,
+      "capture_for_q140": 119,
+      "frozen_receipt_sha256": "e22b3f46a5f04b48e7c682c8dd8c4b638de8fd895ae94e7dee612189a3779142",
+      "replay_receipt_sha256": "372e2bb2224b8a27344882553aaae8b76ee6c3ee509da30ba6e21090b2a3962e",
+      "all_actions_sha256": "a966bbb7e2e7bc839b8615fe8f5b87317e4f9c7d2a87a6e2ba86f01d51faf729",
+      "pre_intervention_actions_sha256": "438f80fcf84eda18bdeb31f6a8aae5e90ec0f9f0984c2128ad37f392f31ff8a8",
+      "numeric_samples": 168,
+      "lossless_rgb_files": 20
+    }
+  },
+  "opening_difference_at_140_mm": 103.02795017233048
+}

@@ -1,0 +1,102 @@
+{
+  "stale_t000_live_wrist.png": {
+    "rgb_sha256_chw_uint8": "b65681967b77d8f52d0942e771f162b78c1ba5f5c2ca0ac491f3beeeb7a117bb",
+    "tensor_sha256_nchw_float": "49c0a7a3aa9b9466253ff7903b648c32a9fd71761a71d21856af83b7e6e7a82e",
+    "png_sha256": "96a1fb27b0b4efab0547996ebf7b5c6e1a14910c5cf7fe71be3bbf871f11c64c"
+  },
+  "stale_t000_live_external.png": {
+    "rgb_sha256_chw_uint8": "98fd00a7fa4a4d97c1ee9213ec0c5e483d78c297621f1830bfff2223a6922499",
+    "tensor_sha256_nchw_float": "9801afebed1c03cd0699b7b2efc6ea4ad2f4ae8f96cbd81a087b0db11b2f8b79",
+    "png_sha256": "9211a204e7aa76f0f20a73ad5ee705db1306b81ec79f68f15addd5384acea361"
+  },
+  "stale_t000_input_wrist.png": {
+    "rgb_sha256_chw_uint8": "b65681967b77d8f52d0942e771f162b78c1ba5f5c2ca0ac491f3beeeb7a117bb",
+    "tensor_sha256_nchw_float": "49c0a7a3aa9b9466253ff7903b648c32a9fd71761a71d21856af83b7e6e7a82e",
+    "png_sha256": "96a1fb27b0b4efab0547996ebf7b5c6e1a14910c5cf7fe71be3bbf871f11c64c"
+  },
+  "stale_t000_input_external.png": {
+    "rgb_sha256_chw_uint8": "98fd00a7fa4a4d97c1ee9213ec0c5e483d78c297621f1830bfff2223a6922499",
+    "tensor_sha256_nchw_float": "9801afebed1c03cd0699b7b2efc6ea4ad2f4ae8f96cbd81a087b0db11b2f8b79",
+    "png_sha256": "9211a204e7aa76f0f20a73ad5ee705db1306b81ec79f68f15addd5384acea361"
+  },
+  "stale_t079_live_wrist.png": {
+    "rgb_sha256_chw_uint8": "1154546bd6aa438c5673c19ab1e302f92d1a3bbab7429d88fdd6386a8dd110fd",
+    "tensor_sha256_nchw_float": "ddf95783aa3c747b429c255274356aa775c6a7d04613a82d402779a0563c38de",
+    "png_sha256": "95379be4dbe277d31e699d8046b0add60b8b750f876c89fbec0823d21c36d153"
+  },
+  "stale_t079_live_external.png": {
+    "rgb_sha256_chw_uint8": "770788b88bfbaf481e9b2ed763c15310b2f6c81f3e8ad845ede674224b828cfa",
+    "tensor_sha256_nchw_float": "bf4a8a831ef76b0e94160c2cad6caaef3274d3eeb3e860553fffaa60bf26d5bc",
+    "png_sha256": "d1e40fa90d1efee097d646f6a1534496db1422dddd6504201f2ff63ad7674ee7"
+  },
+  "stale_t080_live_wrist.png": {
+    "rgb_sha256_chw_uint8": "197544d57930d157dae44a036ec104203cec79f1f101d854dfb4c27161ff5097",
+    "tensor_sha256_nchw_float": "4515ef20fb1951b218a56ed1e81f5ad5812f90982107c168d6930710c7d459e9",
+    "png_sha256": "35d968e93d7af6be146d01b40ed45f39910c8c3b4089c54ce852bda98c6b065b"
+  },
+  "stale_t080_live_external.png": {
+    "rgb_sha256_chw_uint8": "3ab266ff4e439a3c6bcf31223b5b480ca1bf7d214c9eb9b270c53da999eb13a7",
+    "tensor_sha256_nchw_float": "863fb557550dfd11aa0c7ac4c59ccc2017b771a68626459dbacdbcb49c2a7a01",
+    "png_sha256": "573533edddc42b7b77b67b9483bc4e1f348278c934282cc5542e764bc0fb368b"
+  },
+  "stale_t080_input_wrist.png": {
+    "rgb_sha256_chw_uint8": "1154546bd6aa438c5673c19ab1e302f92d1a3bbab7429d88fdd6386a8dd110fd",
+    "tensor_sha256_nchw_float": "ddf95783aa3c747b429c255274356aa775c6a7d04613a82d402779a0563c38de",
+    "png_sha256": "95379be4dbe277d31e699d8046b0add60b8b750f876c89fbec0823d21c36d153"
+  },
+  "stale_t080_input_external.png": {
+    "rgb_sha256_chw_uint8": "3ab266ff4e439a3c6bcf31223b5b480ca1bf7d214c9eb9b270c53da999eb13a7",
+    "tensor_sha256_nchw_float": "863fb557550dfd11aa0c7ac4c59ccc2017b771a68626459dbacdbcb49c2a7a01",
+    "png_sha256": "573533edddc42b7b77b67b9483bc4e1f348278c934282cc5542e764bc0fb368b"
+  },
+  "stale_t119_live_wrist.png": {
+    "rgb_sha256_chw_uint8": "db0b2a7d97c44a6edbeb6a190663b4e88c18eaad7145c3c5cc2a2333b88ec0f0",
+    "tensor_sha256_nchw_float": "ab247c285d239944ff54a16a993084b81175dfe44cb043758af2afa8797c7bd0",
+    "png_sha256": "576ac78e92c7f3c9f9d98f614944fee45ecc75665489919242816190e5c664d7"
+  },
+  "stale_t119_live_external.png": {
+    "rgb_sha256_chw_uint8": "84161f21ac4f0a3710aa28f18b3886cf9a2b408994d53fc88227b9b2a8d702b3",
+    "tensor_sha256_nchw_float": "6958b723c88598efeab5444c56426aa3d348e7f479903b7600a3de7a7039bba8",
+    "png_sha256": "adb49a2ed70a0780d82d5831ea4c9ea1c858d1520e84cf1df939dd761e3a946c"
+  },
+  "stale_t120_live_wrist.png": {
+    "rgb_sha256_chw_uint8": "7b5bfa4a5ddb937c863c35f504ef5f85f0559cd81f380dd86d6b63ab8779ad29",
+    "tensor_sha256_nchw_float": "0db0584dc1c5b92d3946510404d2bbe9613df66fb329020f7ca8c1d03c6f62f2",
+    "png_sha256": "cd3ff22d4016da6b899f9ec8398ff7396318351343192b688928de610ecba9ee"
+  },
+  "stale_t120_live_external.png": {
+    "rgb_sha256_chw_uint8": "8776f254175f89f66eaaa9f23edeae5a73319f00ff14b20b0b1b9f378a822da0",
+    "tensor_sha256_nchw_float": "09a654a7a3e09691119fc5e338440f42e0f4a8a2145e85f1e201c09a4dec7471",
+    "png_sha256": "f02156349a53bb2135c1a77fd02a7bc80a6b59e5104476c71c829a69b902c3ed"
+  },
+  "stale_t120_input_wrist.png": {
+    "rgb_sha256_chw_uint8": "1154546bd6aa438c5673c19ab1e302f92d1a3bbab7429d88fdd6386a8dd110fd",
+    "tensor_sha256_nchw_float": "ddf95783aa3c747b429c255274356aa775c6a7d04613a82d402779a0563c38de",
+    "png_sha256": "95379be4dbe277d31e699d8046b0add60b8b750f876c89fbec0823d21c36d153"
+  },
+  "stale_t120_input_external.png": {
+    "rgb_sha256_chw_uint8": "8776f254175f89f66eaaa9f23edeae5a73319f00ff14b20b0b1b9f378a822da0",
+    "tensor_sha256_nchw_float": "09a654a7a3e09691119fc5e338440f42e0f4a8a2145e85f1e201c09a4dec7471",
+    "png_sha256": "f02156349a53bb2135c1a77fd02a7bc80a6b59e5104476c71c829a69b902c3ed"
+  },
+  "stale_t140_live_wrist.png": {
+    "rgb_sha256_chw_uint8": "7d2497ec47e6b2e77f4faa4bf2c956e2a1e01450bee6a1e10186bb36040761c4",
+    "tensor_sha256_nchw_float": "f893a04d13b3ba0d24e6e2235961d3fa64277deee561e92b5a52f723907c7519",
+    "png_sha256": "3542c821e4f53f551024d2540d4259f10eac366c10e8d90db1b971d3d1b8ba62"
+  },
+  "stale_t140_live_external.png": {
+    "rgb_sha256_chw_uint8": "a7976219977155fe7a0bef8ded924efdea7848b95de396a7a32c0f93687c452a",
+    "tensor_sha256_nchw_float": "dc3f664f370cfecbba97396f05e415ff22e0350c625c8c13bf2922aef9c4c6fe",
+    "png_sha256": "c930af973b6bf520adefd65610ad1bd4449745e2c843c162c5f66cdbbe292842"
+  },
+  "stale_t140_input_wrist.png": {
+    "rgb_sha256_chw_uint8": "db0b2a7d97c44a6edbeb6a190663b4e88c18eaad7145c3c5cc2a2333b88ec0f0",
+    "tensor_sha256_nchw_float": "ab247c285d239944ff54a16a993084b81175dfe44cb043758af2afa8797c7bd0",
+    "png_sha256": "576ac78e92c7f3c9f9d98f614944fee45ecc75665489919242816190e5c664d7"
+  },
+  "stale_t140_input_external.png": {
+    "rgb_sha256_chw_uint8": "a7976219977155fe7a0bef8ded924efdea7848b95de396a7a32c0f93687c452a",
+    "tensor_sha256_nchw_float": "dc3f664f370cfecbba97396f05e415ff22e0350c625c8c13bf2922aef9c4c6fe",
+    "png_sha256": "c930af973b6bf520adefd65610ad1bd4449745e2c843c162c5f66cdbbe292842"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "task_map_sha256": "0c950df0a785aa55de968bb38ccd865d2017f71ddbe6f48cfd05ac0742b6d62d",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "packages": {
+    "torch": "2.11.0+cu128",
+    "mujoco": "3.8.1",
+    "lerobot": "0.6.1",
+    "robosuite": "1.4.0",
+    "gymnasium": "1.3.0",
+    "numpy": "2.2.6"
+  },
+  "tasks": [
+    {
+      "suite": "libero_10",
+      "task": 2,
+      "task_file_stem": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it",
+      "files": {
+        "bddl_files/libero_10/KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it.bddl": "491835cc2eb6956f7ce3d1ee4e266377116168fe453e6529fe105e3b0333635d",
+        "init_files/libero_10/KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it.pruned_init": "02a8401f8d59f5447fc8c5a16f4c158dd8c426c3eaed6779927a2a53e9abf3c5"
+      }
+    },
+    {
+      "suite": "libero_goal",
+      "task": 0,
+      "task_file_stem": "open_the_middle_drawer_of_the_cabinet",
+      "files": {
+        "bddl_files/libero_goal/open_the_middle_drawer_of_the_cabinet.bddl": "832ab48ec476807c767e8985666e295700f92d1f8daeae1c34eee1e75293769b",
+        "init_files/libero_goal/open_the_middle_drawer_of_the_cabinet.pruned_init": "977efe1216bee72bb4e9fa9ec4be1bcfe37fb00ece815eac117feba019b34b9f"
+      }
+    },
+    {
+      "suite": "libero_goal",
+      "task": 2,
+      "task_file_stem": "put_the_wine_bottle_on_top_of_the_cabinet",
+      "files": {
+        "bddl_files/libero_goal/put_the_wine_bottle_on_top_of_the_cabinet.bddl": "2ef6f403a8451e216af44158c1a6c975cf8e5058ad02d78367ac0be443d096fe",
+        "init_files/libero_goal/put_the_wine_bottle_on_top_of_the_cabinet.pruned_init": "b8c659d17c722bf848065bec6b4d088ab8e90f48b5ae991b2f118b0f2b5bbe4b"
+      }
+    },
+    {
+      "suite": "libero_goal",
+      "task": 3,
+      "task_file_stem": "open_the_top_drawer_and_put_the_bowl_inside",
+      "files": {
+        "bddl_files/libero_goal/open_the_top_drawer_and_put_the_bowl_inside.bddl": "3056e4dc72ee590432cfb18c610fd077a572c8b8f256e45328031005dd0b6757",
+        "init_files/libero_goal/open_the_top_drawer_and_put_the_bowl_inside.pruned_init": "1cd5354ade9ab9f323a518515f961df96123b7daeca017df1f62d3e9ff18794f"
+      }
+    },
+    {
+      "suite": "libero_goal",
+      "task": 7,
+      "task_file_stem": "turn_on_the_stove",
+      "files": {
+        "bddl_files/libero_goal/turn_on_the_stove.bddl": "cbd2a0514d53226c5d09e17af40b22935d4cb6ff8fdaff0d55f555de1adecc13",
+        "init_files/libero_goal/turn_on_the_stove.pruned_init": "ed121db31d749647d70741c4c4ef0bd8e0876663986578795968e962d9b91340"
+      }
+    },
+    {
+      "suite": "libero_object",
+      "task": 1,
+      "task_file_stem": "pick_up_the_cream_cheese_and_place_it_in_the_basket",
+      "files": {
+        "bddl_files/libero_object/pick_up_the_cream_cheese_and_place_it_in_the_basket.bddl": "7019f37ee158d67a21338a6df0c441dd8f84979b946b5e20bb49463ef0508ea2",
+        "init_files/libero_object/pick_up_the_cream_cheese_and_place_it_in_the_basket.pruned_init": "5ea5483bca8abd80a8f1935e2c60570d60eaaf6a985c283d62805b46fb76aa94"
+      }
+    },
+    {
+      "suite": "libero_spatial",
+      "task": 2,
+      "task_file_stem": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+      "files": {
+        "bddl_files/libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate.bddl": "5e19880ebc844f86b89f63b172aab0b7a89f85b6e6955891f544f0ea7d0795d5",
+        "init_files/libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate.pruned_init": "27d5b81d739f969e40c72b6c88699e57a91ea61209946b21c593aae5990689cb"
+      }
+    }
+  ]
+}

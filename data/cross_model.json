@@ -1,0 +1,61 @@
+{
+  "physical_pairs": 24,
+  "query0_wrist_bytes_match": 24,
+  "equal_paid_smol": 24,
+  "equal_paid_x": 24,
+  "arms": "early (q1,q3) minus late (q2,q3)",
+  "by_task": {
+    "spatial0": {
+      "smol_early": 5,
+      "smol_late": 0,
+      "x_early": 1,
+      "x_late": 6,
+      "x_minus_smol_diff": -10
+    },
+    "object0": {
+      "smol_early": 0,
+      "smol_late": 0,
+      "x_early": 1,
+      "x_late": 3,
+      "x_minus_smol_diff": -2
+    },
+    "goal0": {
+      "smol_early": 0,
+      "smol_late": 0,
+      "x_early": 0,
+      "x_late": 0,
+      "x_minus_smol_diff": 0
+    },
+    "goal5": {
+      "smol_early": 4,
+      "smol_late": 0,
+      "x_early": 0,
+      "x_late": 1,
+      "x_minus_smol_diff": -5
+    }
+  },
+  "metrics": {
+    "smol_diff": {
+      "net_pp": 37.5,
+      "within_task_paired_percentile95_pp": [
+        25.0,
+        50.0
+      ]
+    },
+    "x_diff": {
+      "net_pp": -33.333333333333336,
+      "within_task_paired_percentile95_pp": [
+        -45.833333333333336,
+        -20.833333333333332
+      ]
+    },
+    "x_minus_smol_diff": {
+      "net_pp": -70.83333333333333,
+      "within_task_paired_percentile95_pp": [
+        -87.5,
+        -50.0
+      ]
+    }
+  },
+  "scope": "Same tasks and initial states; policies retain native encoders, prediction horizon and action controllers. Fixed four-task, exploratory interaction."
+}
